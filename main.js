@@ -326,7 +326,7 @@
  viewStage.addEventListener('pointermove',e=>{if(!dragging)return;state.yaw=clamp(state.yaw+(e.clientX-startX)*.004,-.35,.35);state.pitch=clamp(state.pitch+(startY-e.clientY)*.002,-.23,.23);startX=e.clientX;startY=e.clientY;if(fallback3DState)fallback3DState.draw()});
  viewStage.addEventListener('pointerup',()=>dragging=false);viewStage.addEventListener('pointercancel',()=>dragging=false);
  // Official public accounts aren't configured yet. Replace blank values with official URLs.
- const SOCIAL_LINKS={linkedin:'', instagram:'https://www.instagram.com/morphio.tech/', email:''};
+ const SOCIAL_LINKS={linkedin:'', instagram:'https://www.instagram.com/makunor.tech/', email:''};
  // Buttons and demo interaction: never suggest a booking was sent without backend.
  const dialog=$('demoDialog'),openDemo=$('openDemo'),demoForm=$('demoForm');
  const showDialog=e=>{if(e)e.preventDefault();dialog.showModal()};
