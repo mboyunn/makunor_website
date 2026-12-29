@@ -259,7 +259,7 @@
   const ch=chapters[index];
   stageNumber.textContent='';
   stageKicker.textContent=ch.kicker?t(ch.kicker):'';stageTitle.textContent=t(ch.title);stageDescription.textContent=t(ch.desc);stageFoot.innerHTML=`<span class="tiny-red-dot"></span>${t(ch.foot)}`;
-  let showFeatures=index===4||(index>=7&&index<=10);
+  let showFeatures=index===4||index===8||index===10;
   featureControls.hidden=!showFeatures;featureDetail.hidden=!showFeatures;
   if(showFeatures){
    if(index===4){
